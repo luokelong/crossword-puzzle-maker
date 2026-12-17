@@ -1,0 +1,8 @@
+{
+  "name": "Crossword Puzzle Maker",
+  "description": "Create and export 100% vector printable crossword puzzles with matching answer keys, custom clues, and Holiday, Editorial, Botanical, and Ink Saver themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
