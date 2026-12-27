@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Crossword Puzzle Maker
 
 Create personalized, print-ready crossword puzzles and matching answer keys in minutes—right from your browser, with zero design software required. **Crossword Puzzle Maker** turns your custom list of words and clues into a balanced intersecting puzzle grid, lets you shuffle grid layouts with a single click, switch between four curated print styles, and export crisp 100% vector PDFs in US Letter or A4 format.
